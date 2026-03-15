@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Mum ❤️</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: 'Georgia', serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(-45deg,#ff9a9e,#fad0c4,#fad0c4,#ffdde1);
+background-size:400% 400%;
+animation:bg 10s ease infinite;
+padding:20px;
+}
+
+@keyframes bg{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.container{
+max-width:500px;
+width:100%;
+text-align:center;
+}
+
+.open-btn{
+padding:15px 25px;
+border:none;
+border-radius:30px;
+background:#ff4d6d;
+color:white;
+font-size:18px;
+cursor:pointer;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+transition:0.3s;
+}
+
+.open-btn:hover{
+transform:scale(1.05);
+}
+
+.card{
+display:none;
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+margin-top:20px;
+text-align:left;
+line-height:1.7;
+animation:fade 1.2s ease;
+}
+
+@keyframes fade{
+from{opacity:0;transform:translateY(20px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+h1{
+text-align:center;
+color:#d6336c;
+margin-bottom:15px;
+}
+
+.signature{
+margin-top:25px;
+font-style:italic;
+text-align:right;
+}
+
+.heart{
+text-align:center;
+font-size:28px;
+margin-bottom:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<button class="open-btn" onclick="openLetter()">Tap to Open Your Letter ❤️</button>
+
+<div class="card" id="letter">
+
+<div class="heart">❤️</div>
+
+<h1>Happy Mother's Day Mum</h1>
+
+<p>Mum,</p>
+
+<p>
+Happy Mother’s Day. I’ve been thinking a lot about everything you’ve done for me over the years, and I realized that sometimes I don’t say it enough — or show it enough — how grateful I am for you.
+</p>
+
+<p>
+I know I haven’t always been the easiest son to deal with. There have been times I’ve been stubborn, times I didn’t listen, times I disappointed you, and times I probably hurt you without even realizing it. But through all of that, one thing that has never changed is your love for me.
+</p>
+
+<p>
+No matter how many mistakes I make, you still show up for me. You still pray for me, still worry about me, still care for me, and still believe in me even when I’m not always giving you reasons to. That kind of love is something I don’t take for granted.
+</p>
+
+<p>
+You’ve sacrificed so much for me — your time, your comfort, your energy — just to make sure I’m okay and that I have the chance to become something better. Even when I fall short, you never stop being my mum in the fullest sense of the word.
+</p>
+
+<p>
+Your patience, your forgiveness, and your constant support mean more to me than words can ever properly express. I know I still have a lot of growing to do, but please know that I see you and I appreciate everything you’ve done for me.
+</p>
+
+<p>
+Thank you for every prayer, every sacrifice, every moment of love you’ve given me — even when I didn’t deserve it.
+</p>
+
+<p>
+I pray that God blesses you with happiness, strength, good health, and long life because you truly deserve every good thing in this world.
+</p>
+
+<p>
+Happy Mother’s Day, Mum. I love you more than I say out loud, but please know it’s always there.
+</p>
+
+<p class="signature">
+Your son ❤️
+</p>
+
+</div>
+
+</div>
+
+<script>
+function openLetter(){
+document.querySelector(".open-btn").style.display="none";
+document.getElementById("letter").style.display="block";
+}
+</script>
+
+</body>
+</html>
